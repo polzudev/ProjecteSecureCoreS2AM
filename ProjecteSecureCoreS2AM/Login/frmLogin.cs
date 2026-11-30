@@ -88,7 +88,7 @@ namespace ProjecteSecureCoreS2AM
         private bool CambiarPasswordInicial(DataRow usuario)
         {
             bool cambiada = false;
-            using (frmCambioPassword frm = (frmCambioPassword)CreadorFormularios.Crear("ProjecteSecureCoreS2AM.frmCambioPassword"))
+            using (frmCambioPassword frm = new frmCambioPassword())
             {
                 if (frm.ShowDialog(this) == DialogResult.OK)
                 {
@@ -106,7 +106,7 @@ namespace ProjecteSecureCoreS2AM
             UsuarioValidado = usuario;
             DialogResult = DialogResult.OK;
             Hide();
-            using (Form benvinguda = CreadorFormularios.Crear("ProjecteSecureCoreS2AM.Benvinguda.frmBenvinguda", usuario["UserName"].ToString(), usuario["DescCategory"].ToString()))
+            using (frmBenvinguda benvinguda = new frmBenvinguda(usuario["UserName"].ToString(), usuario["DescCategory"].ToString()))
             {
                 benvinguda.ShowDialog();
             }

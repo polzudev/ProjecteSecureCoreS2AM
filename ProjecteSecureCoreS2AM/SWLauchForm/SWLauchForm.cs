@@ -81,26 +81,27 @@ namespace ProjecteSecureCoreS2AM
 
         public void Ejecutar()
         {
-            string rutaDll = Path.Combine(Application.StartupPath, Classe + ".dll");
-            if (!File.Exists(rutaDll))
+            try
             {
-                MessageBox.Show("L'opció \"" + Texto + "\" encara no està disponible.", "Secure Core",
-                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                string rutaDll = Path.Combine(Application.StartupPath, Classe + ".dll");
+                Assembly ensamblat = File.Exists(rutaDll)
+                    ? Assembly.LoadFrom(rutaDll)
+                    : Assembly.GetExecutingAssembly();
+
+                Type tipus = ensamblat.GetType(Form);
+                if (tipus == null)
+                {
+                    MessageBox.Show("L'opció \"" + Texto + "\" encara no està disponible.", "Secure Core",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return;
+                }
+                object dllBD = Activator.CreateInstance(tipus);
+                ((System.Windows.Forms.Form)dllBD).Show(FindForm());
             }
-            else
+            catch (Exception ex)
             {
-                try
-                {
-                    Assembly ensamblat = Assembly.LoadFrom(rutaDll);
-                    Type tipus = ensamblat.GetType(Form);
-                    object dllBD = Activator.CreateInstance(tipus);
-                    ((System.Windows.Forms.Form)dllBD).Show(FindForm());
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("No s'ha pogut obrir \"" + Texto + "\": " + ex.Message, "Secure Core",
-                        MessageBoxButtons.OK, MessageBoxIcon.Error);
-                }
+                MessageBox.Show("No s'ha pogut obrir \"" + Texto + "\": " + ex.Message, "Secure Core",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

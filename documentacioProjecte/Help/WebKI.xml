@@ -23,7 +23,10 @@
   <HelpKINode Title="Classe property" Url="html/7805f682-1a95-1b18-a85a-dd84afa2c097.htm" />
   <HelpKINode Title="Codigo enumeration member" Url="html/d6da2d2f-b8b6-e243-d180-253ea9d9727f.htm" />
   <HelpKINode Title="ColorFoco property" Url="html/1f13eeab-8583-0adc-baa7-e59d816b6b99.htm" />
-  <HelpKINode Title="ConfigurarDGV method" Url="html/1d35f550-6aa4-a075-be90-bbb88613e939.htm" />
+  <HelpKINode Title="ConfigurarDGV method">
+    <HelpKINode Title="frmBase.ConfigurarDGV Method " Url="html/1d35f550-6aa4-a075-be90-bbb88613e939.htm" />
+    <HelpKINode Title="frmPlanetes.ConfigurarDGV Method " Url="html/1fe8fe40-1058-684f-9379-94e735847d8f.htm" />
+  </HelpKINode>
   <HelpKINode Title="ConfigurarFK method" Url="html/ac618c26-3555-7e1f-26a5-853353225b55.htm" />
   <HelpKINode Title="CreadorFormularios class">
     <HelpKINode Title="CreadorFormularios Class" Url="html/86671b2c-62da-3100-858d-779fe49cd2ce.htm" />
@@ -91,6 +94,16 @@
   <HelpKINode Title="frmLogin.Dispose method" Url="html/f768e319-8e61-e3b2-cff1-0294695c114a.htm" />
   <HelpKINode Title="frmLogin.frmLogin constructor" Url="html/a73c9bc6-7bc8-0b9f-8f98-21deedb313af.htm" />
   <HelpKINode Title="frmLogin.UsuarioValidado property" Url="html/f80dd525-ae67-3f10-0912-19d9d892a791.htm" />
+  <HelpKINode Title="frmPlanetes class">
+    <HelpKINode Title="frmPlanetes Class" Url="html/d88a1fd0-585d-0230-ea42-a3e464fb026b.htm" />
+    <HelpKINode Title="constructor" Url="html/885d600e-7b59-cadc-0db4-a027ce0d6306.htm" />
+    <HelpKINode Title="events" Url="html/7a5d9cdd-b936-fd14-bcc6-abbba700b88a.htm" />
+    <HelpKINode Title="fields" Url="html/cfc6325b-ceaa-badb-57d6-967465c8e776.htm" />
+    <HelpKINode Title="methods" Url="html/f4d4a17f-9d06-2c5b-854a-e82b24ef261e.htm" />
+    <HelpKINode Title="properties" Url="html/4b7ab368-1c7b-a316-80fb-b0d5dee7e6b6.htm" />
+  </HelpKINode>
+  <HelpKINode Title="frmPlanetes.ConfigurarDGV method" Url="html/1fe8fe40-1058-684f-9379-94e735847d8f.htm" />
+  <HelpKINode Title="frmPlanetes.frmPlanetes constructor" Url="html/885d600e-7b59-cadc-0db4-a027ce0d6306.htm" />
   <HelpKINode Title="frmPrincipal class">
     <HelpKINode Title="frmPrincipal Class" Url="html/618e6d0e-dd20-b04d-e592-6160f6bdb498.htm" />
     <HelpKINode Title="constructor" Url="html/16308170-75e0-7874-d7d9-b445eae7c445.htm" />
@@ -162,6 +175,8 @@
   <HelpKINode Title="ProjecteSecureCoreS2AM.frmPrincipal class" Url="html/618e6d0e-dd20-b04d-e592-6160f6bdb498.htm" />
   <HelpKINode Title="ProjecteSecureCoreS2AM.frmSplashScreen class" Url="html/23bd8f70-af95-f4c9-5606-3f773b15b3b7.htm" />
   <HelpKINode Title="ProjecteSecureCoreS2AM.GestorPasswords class" Url="html/f16c7156-dd46-beb8-3a6e-c9a209d6d1c4.htm" />
+  <HelpKINode Title="ProjecteSecureCoreS2AM.MantenimentPlanetes namespace" Url="html/0938bc4a-44b8-0fd9-397a-5dec322e9a43.htm" />
+  <HelpKINode Title="ProjecteSecureCoreS2AM.MantenimentPlanetes.frmPlanetes class" Url="html/d88a1fd0-585d-0230-ea42-a3e464fb026b.htm" />
   <HelpKINode Title="ProjecteSecureCoreS2AM.PrincipalBD class" Url="html/3f23563a-c741-f2a4-e235-6f3ab1cede7e.htm" />
   <HelpKINode Title="ProjecteSecureCoreS2AM.SplashScreenAudioCode class" Url="html/cd6a4fcb-65eb-1b9e-d416-47eb82a8b8bb.htm" />
   <HelpKINode Title="ProjecteSecureCoreS2AM.SWLauchForm class" Url="html/ee361e79-187a-372b-00c9-8caacaf1be2a.htm" />

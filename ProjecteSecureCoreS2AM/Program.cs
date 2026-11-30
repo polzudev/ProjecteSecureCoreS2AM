@@ -13,7 +13,7 @@ namespace ProjecteSecureCoreS2AM
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(CreadorFormularios.Crear("ProjecteSecureCoreS2AM.frmSplashScreen"));
+            Application.Run(new frmSplashScreen());
         }
     }
 }

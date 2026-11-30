@@ -7,7 +7,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjecteSecureCoreS2AM", "P
 EndProject
 Project("{7CF6DF6D-3B04-46F8-A40B-537D21BCA0B4}") = "documentacioProjecte", "documentacioProjecte\documentacioProjecte.shfbproj", "{E5A1677D-9828-4452-A754-DC1A9E647B64}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MantenimentForms", "MantenimentForms\MantenimentForms.csproj", "{FA7C17DA-B52C-418B-B50F-35FE2EA911CC}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MantenimentTaules", "MantenimentTaules", "{9B2D7E41-3C6A-4F58-A1D2-6E8F0B4C7A13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Planets", "MantenimentTaules\Planets\Planets.csproj", "{FA7C17DA-B52C-418B-B50F-35FE2EA911CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceShipCategories", "MantenimentTaules\SpaceShipCategories\SpaceShipCategories.csproj", "{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -25,9 +29,17 @@ Global
 		{FA7C17DA-B52C-418B-B50F-35FE2EA911CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FA7C17DA-B52C-418B-B50F-35FE2EA911CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FA7C17DA-B52C-418B-B50F-35FE2EA911CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FA7C17DA-B52C-418B-B50F-35FE2EA911CC} = {9B2D7E41-3C6A-4F58-A1D2-6E8F0B4C7A13}
+		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31} = {9B2D7E41-3C6A-4F58-A1D2-6E8F0B4C7A13}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D3203978-5A71-40B1-A369-22E72282E48A}

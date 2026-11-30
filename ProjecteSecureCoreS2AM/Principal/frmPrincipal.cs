@@ -161,5 +161,10 @@ namespace ProjecteSecureCoreS2AM
         private void lblSeccion_Click(object sender, EventArgs e)
         {
         }
+
+        private void flpOpciones_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

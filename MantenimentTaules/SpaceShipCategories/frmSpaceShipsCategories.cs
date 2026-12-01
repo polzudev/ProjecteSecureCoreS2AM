@@ -2,9 +2,9 @@ using ProjecteSecureCoreS2AM;
 
 namespace SpaceShipCategories
 {
-    public partial class frmSpaceShipsCategoriesMan : frmBase
+    public partial class frmSpaceShipsCategories : frmBase
     {
-        public frmSpaceShipsCategoriesMan()
+        public frmSpaceShipsCategories()
         {
             InitializeComponent();
             Tabla = "SpaceShipCategories";

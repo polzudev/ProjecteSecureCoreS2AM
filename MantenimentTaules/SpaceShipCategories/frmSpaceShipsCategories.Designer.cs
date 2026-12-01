@@ -1,6 +1,6 @@
 namespace SpaceShipCategories
 {
-    partial class frmSpaceShipsCategoriesMan
+    partial class frmSpaceShipsCategories
     {
         private System.ComponentModel.IContainer components = null;
 
@@ -67,7 +67,7 @@ namespace SpaceShipCategories
             this.txtDescripcio.TabIndex = 4;
             this.txtDescripcio.Tipo = ProjecteSecureCoreS2AM.TipoDato.Texto;
             //
-            // frmSpaceShipsCategoriesMan
+            // frmSpaceShipsCategories
             //
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -76,7 +76,7 @@ namespace SpaceShipCategories
             this.Controls.Add(this.lblDescripcio);
             this.Controls.Add(this.txtCodi);
             this.Controls.Add(this.lblCodi);
-            this.Name = "frmSpaceShipsCategoriesMan";
+            this.Name = "frmSpaceShipsCategories";
             this.Text = "SpaceShipCategories";
             this.Controls.SetChildIndex(this.lblCodi, 0);
             this.Controls.SetChildIndex(this.txtCodi, 0);

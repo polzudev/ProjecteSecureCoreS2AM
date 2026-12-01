@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Planets", "MantenimentTaule
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceShipCategories", "MantenimentTaules\SpaceShipCategories\SpaceShipCategories.csproj", "{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceShipsTypes", "MantenimentTaules\SpaceShipsTypes\SpaceShipsTypes.csproj", "{7E4A9C12-5B3F-4D81-A6E0-2C9F1B8D4E57}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E4A9C12-5B3F-4D81-A6E0-2C9F1B8D4E57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E4A9C12-5B3F-4D81-A6E0-2C9F1B8D4E57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E4A9C12-5B3F-4D81-A6E0-2C9F1B8D4E57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E4A9C12-5B3F-4D81-A6E0-2C9F1B8D4E57}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -40,6 +46,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{FA7C17DA-B52C-418B-B50F-35FE2EA911CC} = {9B2D7E41-3C6A-4F58-A1D2-6E8F0B4C7A13}
 		{5C1E2A47-8B3D-4F6A-9E21-7D4B0C8A6F31} = {9B2D7E41-3C6A-4F58-A1D2-6E8F0B4C7A13}
+		{7E4A9C12-5B3F-4D81-A6E0-2C9F1B8D4E57} = {9B2D7E41-3C6A-4F58-A1D2-6E8F0B4C7A13}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D3203978-5A71-40B1-A369-22E72282E48A}

@@ -46,11 +46,11 @@ namespace ProjecteSecureCoreS2AM
             while (mostrarLogin)
             {
                 mostrarLogin = false;
-                using (frmLogin login = (frmLogin)CreadorFormularios.Crear("ProjecteSecureCoreS2AM.frmLogin"))
+                using (frmLogin login = new frmLogin())
                 {
                     if (login.ShowDialog() == DialogResult.OK)
                     {
-                        using (frmPrincipal principal = (frmPrincipal)CreadorFormularios.Crear("ProjecteSecureCoreS2AM.frmPrincipal", login.UsuarioValidado))
+                        using (frmPrincipal principal = new frmPrincipal(login.UsuarioValidado))
                         {
                             principal.ShowDialog();
                             mostrarLogin = principal.SesionCerrada;

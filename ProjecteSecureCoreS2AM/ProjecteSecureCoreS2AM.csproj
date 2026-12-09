@@ -101,7 +101,6 @@
       <DependentUpon>frmPrincipal.cs</DependentUpon>
     </Compile>
     <Compile Include="Principal\PrincipalBD.cs" />
-    <Compile Include="Reflection\CreadorFormularios.cs" />
     <Compile Include="SWLauchForm\SWLauchForm.cs">
       <SubType>UserControl</SubType>
     </Compile>

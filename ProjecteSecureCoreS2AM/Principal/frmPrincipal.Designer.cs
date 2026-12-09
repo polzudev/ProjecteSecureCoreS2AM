@@ -46,14 +46,9 @@ namespace ProjecteSecureCoreS2AM
             this.picLogo = new System.Windows.Forms.PictureBox();
             this.lblSeccion = new System.Windows.Forms.Label();
             this.flpOpciones = new System.Windows.Forms.FlowLayoutPanel();
-            this.pnlPie = new System.Windows.Forms.Panel();
-            this.lblEstado = new System.Windows.Forms.Label();
-            this.lblHora = new System.Windows.Forms.Label();
-            this.tmrReloj = new System.Windows.Forms.Timer(this.components);
             this.mnuPrincipal.SuspendLayout();
             this.pnlCabecera.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
-            this.pnlPie.SuspendLayout();
             this.SuspendLayout();
             // 
             // mnuPrincipal
@@ -226,49 +221,7 @@ namespace ProjecteSecureCoreS2AM
             this.flpOpciones.Size = new System.Drawing.Size(1100, 475);
             this.flpOpciones.TabIndex = 3;
             this.flpOpciones.Paint += new System.Windows.Forms.PaintEventHandler(this.flpOpciones_Paint);
-            // 
-            // pnlPie
-            // 
-            this.pnlPie.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(40)))), ((int)(((byte)(50)))));
-            this.pnlPie.Controls.Add(this.lblEstado);
-            this.pnlPie.Controls.Add(this.lblHora);
-            this.pnlPie.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnlPie.Location = new System.Drawing.Point(0, 666);
-            this.pnlPie.Name = "pnlPie";
-            this.pnlPie.Size = new System.Drawing.Size(1100, 34);
-            this.pnlPie.TabIndex = 4;
-            // 
-            // lblEstado
-            // 
-            this.lblEstado.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.lblEstado.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEstado.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(201)))), ((int)(((byte)(207)))), ((int)(((byte)(220)))));
-            this.lblEstado.Location = new System.Drawing.Point(0, 0);
-            this.lblEstado.Name = "lblEstado";
-            this.lblEstado.Padding = new System.Windows.Forms.Padding(16, 0, 0, 0);
-            this.lblEstado.Size = new System.Drawing.Size(900, 34);
-            this.lblEstado.TabIndex = 0;
-            this.lblEstado.Text = "Sessió iniciada";
-            this.lblEstado.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblHora
-            // 
-            this.lblHora.Dock = System.Windows.Forms.DockStyle.Right;
-            this.lblHora.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblHora.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(194)))), ((int)(((byte)(48)))));
-            this.lblHora.Location = new System.Drawing.Point(900, 0);
-            this.lblHora.Name = "lblHora";
-            this.lblHora.Padding = new System.Windows.Forms.Padding(0, 0, 16, 0);
-            this.lblHora.Size = new System.Drawing.Size(200, 34);
-            this.lblHora.TabIndex = 1;
-            this.lblHora.Text = "00:00:00";
-            this.lblHora.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // tmrReloj
-            // 
-            this.tmrReloj.Interval = 1000;
-            this.tmrReloj.Tick += new System.EventHandler(this.tmrReloj_Tick);
-            // 
+            //
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -277,7 +230,6 @@ namespace ProjecteSecureCoreS2AM
             this.ClientSize = new System.Drawing.Size(1100, 700);
             this.Controls.Add(this.flpOpciones);
             this.Controls.Add(this.lblSeccion);
-            this.Controls.Add(this.pnlPie);
             this.Controls.Add(this.pnlCabecera);
             this.Controls.Add(this.mnuPrincipal);
             this.MainMenuStrip = this.mnuPrincipal;
@@ -285,14 +237,12 @@ namespace ProjecteSecureCoreS2AM
             this.Name = "frmPrincipal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Secure Core";
-            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.frmPrincipal_FormClosed);
             this.Load += new System.EventHandler(this.frmPrincipal_Load);
             this.mnuPrincipal.ResumeLayout(false);
             this.mnuPrincipal.PerformLayout();
             this.pnlCabecera.ResumeLayout(false);
             this.pnlCabecera.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo)).EndInit();
-            this.pnlPie.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -316,9 +266,5 @@ namespace ProjecteSecureCoreS2AM
         private System.Windows.Forms.Label lblRango;
         private System.Windows.Forms.Label lblSeccion;
         private System.Windows.Forms.FlowLayoutPanel flpOpciones;
-        private System.Windows.Forms.Panel pnlPie;
-        private System.Windows.Forms.Label lblEstado;
-        private System.Windows.Forms.Label lblHora;
-        private System.Windows.Forms.Timer tmrReloj;
     }
 }

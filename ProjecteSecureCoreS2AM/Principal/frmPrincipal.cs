@@ -36,9 +36,6 @@ namespace ProjecteSecureCoreS2AM
                 MessageBox.Show("No s'ha pogut accedir a la base de dades: " + ex.Message, "Secure Core",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-            lblEstado.Text = "Sessió iniciada a les " + DateTime.Now.ToString("HH:mm");
-            MostrarHora();
-            tmrReloj.Start();
         }
 
         private void CargarPerfil()
@@ -124,16 +121,6 @@ namespace ProjecteSecureCoreS2AM
             Close();
         }
 
-        private void MostrarHora()
-        {
-            lblHora.Text = DateTime.Now.ToString("dd/MM/yyyy  HH:mm:ss");
-        }
-
-        private void tmrReloj_Tick(object sender, EventArgs e)
-        {
-            MostrarHora();
-        }
-
         private void mnuInfoUsuario_Click(object sender, EventArgs e)
         {
             MostrarInfoUsuario();
@@ -147,11 +134,6 @@ namespace ProjecteSecureCoreS2AM
         private void mnuSalir_Click(object sender, EventArgs e)
         {
             Close();
-        }
-
-        private void frmPrincipal_FormClosed(object sender, FormClosedEventArgs e)
-        {
-            tmrReloj.Stop();
         }
 
         private void pnlCabecera_Paint(object sender, PaintEventArgs e)

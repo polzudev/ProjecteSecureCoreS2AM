@@ -15,5 +15,10 @@ namespace UserCategories
             InitializeComponent();
             Tabla = "UserCategories";
         }
+
+        private void frmUserCategoriesMan_Load(object sender, System.EventArgs e)
+        {
+
+        }
     }
 }

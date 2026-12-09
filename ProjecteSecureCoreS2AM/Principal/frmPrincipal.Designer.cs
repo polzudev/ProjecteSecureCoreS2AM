@@ -68,6 +68,7 @@ namespace ProjecteSecureCoreS2AM
             this.mnuPrincipal.Name = "mnuPrincipal";
             this.mnuPrincipal.Size = new System.Drawing.Size(1100, 31);
             this.mnuPrincipal.TabIndex = 0;
+            this.mnuPrincipal.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.mnuPrincipal_ItemClicked);
             // 
             // mnuSecureCore
             // 

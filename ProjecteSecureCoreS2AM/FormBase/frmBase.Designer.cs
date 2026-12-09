@@ -34,8 +34,6 @@ namespace ProjecteSecureCoreS2AM
             this.btnCancelar = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
             this.dgvDatos = new System.Windows.Forms.DataGridView();
-            this.swTextBox1 = new ProjecteSecureCoreS2AM.SWTextBox();
-            this.swTextBox2 = new ProjecteSecureCoreS2AM.SWTextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvDatos)).BeginInit();
             this.SuspendLayout();
             // 
@@ -127,39 +125,13 @@ namespace ProjecteSecureCoreS2AM
             this.dgvDatos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvDatos.Size = new System.Drawing.Size(852, 348);
             this.dgvDatos.TabIndex = 54;
-            // 
-            // swTextBox1
-            // 
-            this.swTextBox1.CampoBD = null;
-            this.swTextBox1.ColorFoco = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(62)))), ((int)(((byte)(76)))));
-            this.swTextBox1.EsClaveForanea = false;
-            this.swTextBox1.Location = new System.Drawing.Point(621, 69);
-            this.swTextBox1.Name = "swTextBox1";
-            this.swTextBox1.PuedeEstarVacio = false;
-            this.swTextBox1.Size = new System.Drawing.Size(100, 22);
-            this.swTextBox1.TabIndex = 55;
-            this.swTextBox1.Tipo = ProjecteSecureCoreS2AM.TipoDato.Texto;
-            // 
-            // swTextBox2
-            // 
-            this.swTextBox2.CampoBD = null;
-            this.swTextBox2.ColorFoco = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(62)))), ((int)(((byte)(76)))));
-            this.swTextBox2.EsClaveForanea = false;
-            this.swTextBox2.Location = new System.Drawing.Point(621, 97);
-            this.swTextBox2.Name = "swTextBox2";
-            this.swTextBox2.PuedeEstarVacio = false;
-            this.swTextBox2.Size = new System.Drawing.Size(100, 22);
-            this.swTextBox2.TabIndex = 56;
-            this.swTextBox2.Tipo = ProjecteSecureCoreS2AM.TipoDato.Texto;
-            // 
+            //
             // frmBase
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(27)))), ((int)(((byte)(33)))));
             this.ClientSize = new System.Drawing.Size(900, 620);
-            this.Controls.Add(this.swTextBox2);
-            this.Controls.Add(this.swTextBox1);
             this.Controls.Add(this.dgvDatos);
             this.Controls.Add(this.btnEliminar);
             this.Controls.Add(this.btnCancelar);
@@ -186,7 +158,5 @@ namespace ProjecteSecureCoreS2AM
         private System.Windows.Forms.Button btnCancelar;
         private System.Windows.Forms.Button btnEliminar;
         protected System.Windows.Forms.DataGridView dgvDatos;
-        private SWTextBox swTextBox1;
-        private SWTextBox swTextBox2;
     }
 }

@@ -67,7 +67,7 @@ namespace ProjecteSecureCoreS2AM
                 mnuOpciones.DropDownItems.Add(CrearItemMenu(lanzador));
             }
 
-            lblSeccion.Text = "OPCIONS DISPONIBLES (" + lanzadores.Count + ")";
+            lblSeccion.Text = "opcions disponibles (" + lanzadores.Count + ")";
             mnuOpciones.Enabled = lanzadores.Count > 0;
         }
 
@@ -163,6 +163,11 @@ namespace ProjecteSecureCoreS2AM
         }
 
         private void flpOpciones_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void mnuPrincipal_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
         {
 
         }
